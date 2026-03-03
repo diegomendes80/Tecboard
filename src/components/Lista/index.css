@@ -1,0 +1,21 @@
+.lista{
+     border-radius: 8px;
+    background-color: transparent;
+    border: 1px solid #4A4949;
+    font-weight: 400;
+    font-size: 16px;
+    color: #FFFFFF;
+    line-height: 120%;
+    padding: 8px 16px;
+}
+
+.lista option {
+  background-color: #1E1E1E;
+  color: #FFFFFF;
+}
+
+
+.lista option:checked {
+  background-color: #4A4949;
+  color: #FFFFFF;
+}
