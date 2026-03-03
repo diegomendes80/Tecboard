@@ -1,16 +1,112 @@
-# React + Vite
+# 🚀 TecBoard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Uma aplicação React para criação e organização de eventos de tecnologia por tema.
 
-Currently, two official plugins are available:
+O projeto permite visualizar eventos agrupados por categorias como Front-end, Back-end, DevOps, Inteligência Artificial, Data Science e Cloud, além de possibilitar a criação dinâmica de novos eventos através de um formulário.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🖼️ Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<img src="./public/preview.png" alt="Preview do projeto" width="100%"/>
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧠 Funcionalidades
+
+✔️ Listagem de eventos organizados por tema  
+✔️ Agrupamento automático por categoria  
+✔️ Criação dinâmica de novos eventos  
+✔️ Formulário com validação  
+✔️ Interface moderna e responsiva  
+✔️ Estrutura baseada em componentes reutilizáveis  
+
+---
+
+## 🏗️ Estrutura do Projeto
+
+```
+src/
+ ├── components/
+ │    ├── Banner
+ │    ├── Botao
+ │    ├── CampoForm
+ │    ├── CampoInput
+ │    ├── CardEvento
+ │    ├── FormEvent
+ │    ├── Label
+ │    ├── Lista
+ │    └── Tema
+ │
+ ├── App.jsx
+ └── main.jsx
+```
+
+---
+
+## ⚙️ Tecnologias Utilizadas
+
+- ⚛️ React
+- ⚡ Vite
+- 🎨 CSS
+- 🧩 Componentização
+- 📦 useState para gerenciamento de estado
+
+---
+
+## 📚 Conceitos Aplicados
+
+- Renderização dinâmica com `.map()`
+- Uso de `key` em listas
+- Manipulação de formulários com `FormData`
+- Elevação de estado (Lifting State Up)
+- Filtragem de dados com `.filter()`
+- Organização modular de componentes
+
+---
+
+## 🚀 Como Executar o Projeto
+
+```bash
+# Clone o repositório
+git clone https://github.com/seu-usuario/tecboard.git
+
+# Acesse a pasta
+cd tecboard
+
+# Instale as dependências
+npm install
+
+# Rode o projeto
+npm run dev
+```
+
+A aplicação estará disponível em:
+
+```
+http://localhost:5173
+```
+
+---
+
+## ✨ Melhorias Futuras
+
+- Persistência com LocalStorage
+- Integração com API
+- Sistema de edição de eventos
+- Sistema de exclusão
+- Deploy em produção
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Diego Mendes**  
+📍 Fortaleza - CE  
+🎓 Engenharia da Computação  
+
+---
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT.
